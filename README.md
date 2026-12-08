@@ -67,7 +67,9 @@ Jogo inspirado no clássico Breakout, desenvolvido com mecânicas de movimentaç
 ## 📊 Estatísticas do GitHub
 
 <div align="center">
+
 ![GitHub Streak](https://streak-stats.demolab.com/?user=barcellosz&theme=tokyonight&hide_border=true)
+
 </div>
 
 ---
