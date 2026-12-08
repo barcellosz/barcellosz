@@ -1,119 +1,86 @@
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:071426,50:0757A6,100:00BFFF&height=200&section=header&text=Lucas+Barcellos+dos+Santos&fontSize=60&fontColor=FFFFFF&animation=fadeIn" />
+</div>
 
+<div align="center">
+    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+sou+o+Lucas%21;Bem-vindo(a)+ao+meu+GitHub%21;Desenvolvedor+em+constante+evolu%C3%A7%C3%A3o%21" alt="Texto animado" />
+</div>
 
-\<div align="center">
+## 👨‍💻 Sobre mim
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hello%2C+World!+%F0%9F%91%8B;Java+Developer+in+progress;Building+projects+and+learning+every+day;Welcome+to+my+GitHub](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&duration=3000\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=650\&lines=Hello%2C+World!+%F0%9F%91%8B;Java+Developer+in+progress;Building+projects+and+learning+every+day;Welcome+to+my+GitHub)!" />
+<div align="center">
 
-\<br/>
+🎓 Estudante de Ciência da Computação no IFSP
 
-\
+Buscando novos desafios e oportunidades para continuar aprendendo e evoluindo como desenvolvedor.
 
+</div>
 
-\</div>
+💡 Tenho interesse em desenvolver projetos eficientes, organizados e bem estruturados, que solucionem problemas reais e contribuam positivamente para a sociedade.
 
----
+🚀 Áreas de interesse:
 
-## 👨‍💻 About Me
+    💻 Desenvolvimento de Software
+    🗄️ Bancos de Dados
+    ⚙️ Desenvolvimento Backend
 
-java
-public class Developer {
+<div align="center">
 
-    String name = "Lucas Barcellos dos Santos";
-    String username = "barcellosz";
-    String mainLanguage = "Java";
+Sempre aprendendo, evoluindo e transformando ideias em projetos.
 
-    String[] technologies = {
-        "Java",
-        "JavaFX",
-        "Git",
-        "GitHub"
-    };
-
-    String currentFocus = "Software Development";
-
-    public void sayHello() {
-        System.out.println("Welcome to my GitHub!");
-    }
-}
-```
-
-- 💻 Estudante e entusiasta de programação.
-- ☕ Aprimorando meus conhecimentos na área.
-- 🚀 Desenvolvendo projetos pessoais.
-- 📚 Sempre aprendendo novas tecnologias.
-- 🎯 Buscando evoluir como desenvolvedor.
+</div>
 
 ---
 
-## ⚡ Tech Stack
+## 🛠️ Tecnologias & Ferramentas
 
-\<div align="center">
-
-\<img src="[https://skillicons.dev/icons?i=java,git,github&theme=dark](https://skillicons.dev/icons?i=java,git,github\&theme=dark)" />
-
-\</div>
+<div align="center">
+    <img src="https://skillicons.dev/icons?i=java,c,git,github,vscode,idea&theme=dark" alt="Java, C, Git, GitHub, VSCode e IntelliJ IDEA" />
+</div>
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Projetos
 
-\<div align="center">
+### 🏆 SimuladorCampeonato
 
-\<a href="[https://github.com/barcellosz/CampeonatoFinal](https://github.com/barcellosz/CampeonatoFinal)"> \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=barcellosz&repo=CampeonatoFinal&theme=tokyonight&hide_border=true&title_color=38BDF8&icon_color=38BDF8](https://github-readme-stats.vercel.app/api/pin/?username=barcellosz\&repo=CampeonatoFinal\&theme=tokyonight\&hide_border=true\&title_color=38BDF8\&icon_color=38BDF8)" /> \</a>
+Sistema de gerenciamento de seu próprio time de futebol em campeonatos desenvolvido em Java e JavaFX.
 
-\</div>
+<div align="left">
+  <a href="https://github.com/barcellosz/SimuladorCampeonato">
+    <img src="https://img.shields.io/badge/Ver%20projeto-0757A6?style=flat&logo=github&logoColor=white" alt="Ver projeto" />
+  </a>
+</div>
 
-### 🏆 CampeonatoFinal
+### 🧱 Breakout
 
-Sistema de gerenciamento de campeonatos desenvolvido com Java e JavaFX.
+Jogo inspirado no clássico Breakout, desenvolvido com mecânicas de movimentação de plataforma e destruição de blocos.
 
-
-
----
-
-## 📊 GitHub Analytics
-
-\<div align="center">
-
-\<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=barcellosz&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=barcellosz\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true\&rank_icon=github)" />
-
-\<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=barcellosz&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=barcellosz\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-
-\<br/>
-
-\<img width="75%" src="[https://streak-stats.demolab.com?user=barcellosz&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=barcellosz\&theme=tokyonight\&hide_border=true)" />
-
-\</div>
+<div align="left">
+  <a href="https://github.com/barcellosz/breakout">
+    <img src="https://img.shields.io/badge/Ver%20projeto-0757A6?style=flat&logo=github&logoColor=white" alt="Ver projeto" />
+  </a>
+</div>
 
 ---
 
-## 🐍 Contribution Graph
+## 📊 Estatísticas do GitHub
 
-\<div align="center">
-
-\<img src="[https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg)" alt="GitHub contribution snake animation" />
-
-\</div>
+<div align="center">
+![GitHub Streak](https://streak-stats.demolab.com/?user=barcellosz&theme=tokyonight&hide_border=true)
+</div>
 
 ---
 
-## 👁️ Profile Views
-
-\<div align="center">
-
-\<img src="[https://komarev.com/ghpvc/?username=barcellosz&label=PROFILE+VIEWS&color=0284C7&style=for-the-badge](https://komarev.com/ghpvc/?username=barcellosz\&label=PROFILE+VIEWS\&color=0284C7\&style=for-the-badge)" />
-
-\</div>
-
----
-
-\<div align="center">
-
-### 💙 Thanks for visiting my profile!
-
-**Code. Build. Innovate. Repeat.**
-
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=450&lines=See+you+in+the+next+commit!;Keep+coding+%F0%9F%9A%80](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=16\&duration=3000\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=450\&lines=See+you+in+the+next+commit!;Keep+coding+%F0%9F%9A%80)" />
-
-\</div>
-
+<div align="center">
+  <h3>💙 Obrigado pela visita!</h3>
+    <a href="https://github.com/barcellosz">
+  <img src="https://img.shields.io/badge/GitHub-0757A6?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+&nbsp;
+<a href="https://www.linkedin.com/in/lucas-barcellos-dos-santos-bba83a406/">
+  <img src="https://img.shields.io/badge/LinkedIn-0757A6?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<br/><br/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=400&lines=Code.+Learn.+Create.+Repeat." alt="Code. Learn. Create. Repeat." />
+</div>
